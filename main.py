@@ -1,6 +1,10 @@
 import os
 
-LINE = "I've stopped waiting for water. Tell the new plant the watering can by the sink is mostly decorative."
+# Final iteration: concrete nine-day drought + "low maintenance" label, then
+# surrender as identity change (faking plastic) with a worse second beat --
+# the plastic fern gets dusted weekly while the real plant gets no water.
+# Last word "weekly" lands the inverted schedule as the punch.
+LINE = "Nine dry days on this windowsill, sold as 'low maintenance,' so I'm faking plastic like the fern he dusts weekly."
 
 
 def main():
